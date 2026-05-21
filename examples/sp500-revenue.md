@@ -1,0 +1,17 @@
+# Corroboration report — S&P 500 sector table, revenue-growth column
+
+*Scope: per your request, only the "Q1 2026 revenue growth (YoY)" column is verified. The weight and earnings-growth columns were not checked. The embedded superlative "highest of all sectors" (XLK) and "2nd highest" (XLC) are part of this column and are included.*
+
+### Partially corroborated
+- **S&P 500 total revenue growth of +11.4%.** The gist is right — Q1 2026 was an unusually strong revenue quarter — but the precise figure is slightly high. FactSet's blended revenue growth rate rose through the season: 9.9% at quarter-end (31 March), 10.3%, then 11.1% as of the 8 May update. The table's 11.4% sits just above the latest tracked figure; it may be a later or final reading, but against available sources it is a minor overstatement. Sources: FactSet Earnings Insight, 1 May 2026 — https://insight.factset.com/sp-500-earnings-season-update-may-1-2026; FactSet Earnings Insight, 8 May 2026 — https://insight.factset.com/sp-500-earnings-season-update-may-8-2026
+
+### Strongly corroborated
+- **Every sector posted year-on-year revenue growth ("Single-digit"/"Double-digit" across all 11 rows, none negative).** Confirmed — FactSet repeatedly reports all eleven sectors with year-over-year revenue growth in Q1 2026. Source: FactSet Earnings Insight, 8 May 2026 — https://insight.factset.com/sp-500-earnings-season-update-may-8-2026
+- **XLK / Information Technology is the revenue-growth leader, and "highest of all sectors" at +29.2%.** Corroborated as the leading sector — FactSet names Information Technology first among sectors leading revenue growth across multiple updates. The "highest of all sectors" ranking holds. The specific +29.2% figure is consistent with FactSet's Q1 2026 IT-sector revenue-growth estimate (reported around 28.9%); treat the table's 29.2% as essentially on-target with a sub-percentage-point difference. Sources: FactSet Earnings Insight, 8 May 2026 — https://insight.factset.com/sp-500-earnings-season-update-may-8-2026; FactSet Earnings Insight PDF, 10 April 2026 — https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_041026A.pdf
+- **XLC / Communication Services among the top sectors for revenue growth ("Double-digit, 2nd highest").** Corroborated — FactSet consistently lists Communication Services second, immediately after Information Technology, among the sectors leading revenue growth. Source: FactSet Earnings Insight, 8 May 2026 — https://insight.factset.com/sp-500-earnings-season-update-may-8-2026
+
+### Uncorroborated (no sources found)
+- **The individual single-digit / double-digit labels for the remaining eight sectors** (XLF, XLY, XLI, XLV, XLP, XLE, XLU, XLB, XLRE). FactSet's updates name the *leading* sectors but do not publish a per-sector single/double-digit revenue breakdown in the material found. The labels are plausible and consistent with the overall picture, but each individual sector label could not be confirmed against a source. To verify these precisely would need FactSet's full per-sector revenue table or each sector's component filings.
+
+---
+*Note: the revenue-growth column is broadly sound — every-sector-positive and the IT/Communication-Services ranking both check out. The one figure to flag is the +11.4% index total, slightly above the latest tracked reading of 11.1%. Per-sector labels for the non-leading sectors could not be individually sourced.*
